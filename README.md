@@ -1,3 +1,4 @@
+![Marketing Performance & KPI Analysis](assets/banner.jpeg)
 # Marketing Performance & KPI Analysis
 
 End-to-end business analyst project for a medium-size insurance company in Kenya: which marketing channels win and keep customers at an acceptable cost, and where should the budget go next?
